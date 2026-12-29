@@ -39,7 +39,7 @@ containers:
 
 homer:
   # renovate: datasource=github-releases depName=homer-dashboard/homer
-  version: v26.12.3
+  version: v26.12.4
 
 themepark:
   theme: organizr
